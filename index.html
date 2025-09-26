@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+<style>
+    body{
+        margin: 0px;
+        padding: opx;
+        box-sizing: border-box;
+       
+        overflow-x: hidden;
+    }
+    .top{
+        background-color: rgb(24, 23, 23);
+        justify-content: space-between;
+     place-content: center;
+         padding: 10px;
+            width:100%;
+         margin: 0px;
+
+    position: fixed;
+    top: 0px;
+    }
+    img{
+        margin-right: 200px;
+        margin-left: 50px;
+        margin-top: 15px;
+     
+    }
+a{
+    text-decoration: none;
+    color: white;
+   font-family: "Barlow Condensed", sans-serif;
+    font-size: 15px;
+    font-size: smaller;
+    margin-left: 30px;
+}
+a:hover{
+    color: #FFD43B;
+}
+button{
+    background-color: black;
+    color: white;
+    padding:15px;
+    border: 2px solid rgb(58, 57, 57);
+    margin-left: 200px;
+   
+}
+.top-bar{
+  
+    color: white;
+background-color:  rgb(24, 23, 23);
+    width: 78%;
+    height: 18vh;
+   margin-top: 100px;
+    transform: rotate(-90deg);
+    place-content: center;
+   
+    margin-left:780px;
+position: fixed;
+
+
+}
+.box2{
+   padding: 15px;
+   border: 1px solid rgb(58, 57, 57);
+   transition: background-color 4s ,color 2s;
+  
+   
+}
+.box2:hover{
+    background-color: #FFD43B;
+    color: black;
+}
+
+
+.image-container {
+  position: relative;
+  width: 90%; 
+  height: 100vh;
+  margin-top: 80px;
+}
+
+.image-container img {
+  width: 103%;
+  height: auto;
+  margin: 0px;
+  display: block;
+  margin-left: 0px;
+}
+
+.overlay-text {
+  position: absolute;
+  top: 0;
+  left: 300px;
+  background-color: rgba(0, 0, 0, 0.0); 
+  color: white;
+  margin-top: 30%;
+  display: block;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  font-size: 20px;
+  text-align: center;
+   font-weight: 100;
+}
+
+.image-container:hover .overlay-text {
+  opacity: 5;
+}
+.box4{
+background-color: #FFD43B;
+ color: #000; 
+ font-size: small;
+ font-weight: 10; 
+ padding: 20px;
+  margin-right: 400px;
+  border: none;
+  border-radius: 5px ;
+  transition: background-color 3s, color 1s;
+}
+.box4:hover{
+    background-color: white;
+    color: #FFD43B;
+}
+.box5{
+    margin-top: 10%;
+    width: 400px;
+    height: auto;
+     box-shadow: 0 12px 30px rgba(0, 0, 0, 12);
+    position: relative;
+}
+.box5 img :hover{
+    transform: rotate(360deg);
+}
+.box6{
+    width: 100px;
+    height: auto;
+     box-shadow: 0 12px 30px rgba(0, 0, 0, 12);
+    position: absolute;
+    top: 210%;
+    right: 50%;
+}
+.main{
+    display: flex;
+}
+#bar{
+    border: 1px solid white;
+    margin-top: 100px;
+  width: 400px;
+}
+#nav{
+  
+    width: 400px;
+      text-align: center;
+      align-items: center;
+      margin-left: 35%;
+}
+#image-container {
+  display: flex;
+  margin-left: 60px;
+}
+
+.image-box {
+  position: relative;
+  overflow: hidden;
+  width: 280px; 
+  height: 350px; 
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  display: block;
+ 
+}
+
+.overlay {
+  position: absolute;
+  top: 15px;
+  left: 0%;
+  width: 20%;
+  height: 80vh;
+  background-color: #FFD43B;
+ 
+  transition: width 1s ease;
+ 
+}
+
+.image-box:hover .overlay {
+  width: 100%;
+}
+.nav-bar{
+    border: 1px solid black;
+    padding:20px 5px 20px 0px;
+    margin-left: 10%;
+    display: flex;
+    gap: 100px;
+    width: 80%;
+    height: 20vh;
+    text-align: center;
+}
+
+</style>
+</head>
+<body>
+<div class="top">
+        <img src="logo.png.webp" alt="">
+     
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Works</a>
+        <a href="#">Services</a>
+        <a href="#">Blogs</a>
+        <a href="#">Contact</a>
+       
+        <button><i class="fa-solid fa-headphones" style="color: #FFD43B;"></i>+44 5634 693785</button>
+    </div>
+  
+<div class="top-bar">
+   
+       <a class="box2" href="#" style="margin-left: 250px;" >FACEBOOK</a>
+      <a class="box2" href="#">TWITER</a>
+   <a class="box2" href="#">INSTAGRAM</a>
+    
+</div>
+
+      <div class="image-container">
+  <img src="download (28).jpg" alt="Main Image">
+  <div class="overlay-text"><h1 style="font-family: Arial, Helvetica, sans-serif; margin-right: 200px;">Here,s the Preview of Interior Design Confrence Of 2019</h1> 
+  <br> <br> <button class="box4">LEARN MORE ABOUT THIS</button>
+</div>
+</div>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+<div class="main">
+<div id="top">
+<img class="box5" src="images.jfif" alt="">
+<img class="box6" src="download (3).jfif" alt=""></div>
+<div id="bar">
+    <span style="color: #FFD43B;">About our company</span>
+    <h1 style="font-family: Arial, Helvetica, sans-serif;">we,ve been crating Awesomeness Since 1992</h1>
+    <p >Lorem ipsum, dolor sit amet consectetur adipisicing elit. Numquam, fugit cupiditate! Accusantium magni dolores delectus ullam quidem, provident numquam cum atque modi, ducimus consequuntur laborum porro laudantium libero nostrum sit eaque odio a temporibus tenetur, ipsa deserunt dolore asperiores? Accusamus, libero inventore iste veritatis rerum dolore quos ducimus unde velit.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque officia rem nulla. Perferendis consequatur necessitatibus quae neque placeat? Pariatur, neque.</p>
+    <button style="width: 250px; margin-right: 300px; margin-top: 70px;" class="box4">LEARN MORE ABOUT THIS</button>
+</div>
+
+</div>
+<br> <br>
+<br> <br> <br>
+ <div id="nav">
+
+    <span style="color: #FFD43B; font-family: Arial, Helvetica, sans-serif;">ABOUT OUR COMPANY</span>
+    <h1 style="font-family: Arial, Helvetica, sans-serif;">some statistics that we want to show our viewers</h1>
+ </div>
+<br>
+<br><br><br>
+ <div id ="image-container">
+  <div class="image-box">
+    <img src="download (5).jfif" alt="Image 1">
+    <div class="overlay"></div>
+  </div>
+
+  <div class="image-box">
+    <img src="download (6).jfif" alt="Image 2">
+    <div class="overlay"></div>
+  </div>
+
+  <div class="image-box">
+    <img src="download (7).jfif" alt="Image 3">
+    <div class="overlay"></div>
+  </div>
+
+  <div class="image-box">
+    <img src="download (8).jfif" alt="Image 4">
+    <div class="overlay"></div>
+  </div>
+</div>
+  <br><br><br><br>
+  <div class="nav-bar">
+    <div class="btn">
+    <span style="color: #FFD43B; font-family: Arial, Helvetica, sans-serif; font-size: small;">GET A QUICK RESPONSE FROM OUR TEAM</span>
+    <H1 style="font-family: Arial, Helvetica, sans-serif; margin-left: 20px;">Get to Know Project Estimate?</H1>
+    </div>
+    <button style="background-color: #000; color: white; padding:10px; height: 60px; width: 200px; margin-top: 30px;">GET A QUOTE NOW</button>
+
+  </div>
+  <br> <br> <br> <br>
+</body>
+</html>
